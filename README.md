@@ -20,7 +20,7 @@ Implemented a calculated column using `SWITCH(TRUE(), ...)` to segment customers
 ## Dashboard Preview
 
 ### Page 1: Executive Overview
-![Overview Page](images/Screenshot 2026-12-16 152223.png)
+![Overview Page](images/1.png)
 
 ### Page 2: Churn Risk & Drivers
-![Churn Risk & Drivers](images/Screenshot 2026-12-16 152224.png)
+![Churn Risk & Drivers](images/2.png)
