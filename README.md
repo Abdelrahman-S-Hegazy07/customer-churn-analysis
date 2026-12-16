@@ -18,6 +18,9 @@ Implemented a calculated column using `SWITCH(TRUE(), ...)` to segment customers
 3. **Proactive Retention:** Target **High Risk** customers ahead of monthly billing renewals.
 
 ## Dashboard Preview
-<!-- Add screenshots from your /images folder here -->
-<!-- ![Overview Page](images/page1-overview.png) -->
-<!-- ![Churn Risk & Drivers](images/page2-risk-analysis.png) -->
+
+### Page 1: Executive Overview
+![Overview Page](images/Screenshot 2026-12-16 152223.png)
+
+### Page 2: Churn Risk & Drivers
+![Churn Risk & Drivers](images/Screenshot 2026-12-16 152224.png)
